@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal Conheça o IF Baiano - Campus Senhor do Bonfim.">
+  <title>Mapeamento | Conheça o IF Baiano</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo"><div class="topo-conteudo">
+      <a class="marca" href="index.html"><strong>IF BAIANO</strong><span>Campus Senhor do Bonfim</span></a>
+      <nav class="menu" aria-label="Navegação principal"><a href="index.html">Início</a><a href="setores.html">Setores</a><a href="professores.html">Professores</a><a href="tecnicos.html">Técnicos</a><a href="producoes.html">Produções</a><a href="mapeamento.html" aria-current="page">Mapeamento</a><a href="desenvolvedores.html">Desenvolvedores</a><a href="fontes.html">Fontes e política</a></nav>
+    </div></header>
+<main>
+
+<div class="cabecalho-pagina"><h1>Formulário de <span>Mapeamento</span></h1><p>Indique pessoas, setores, produções ou solicite uma correção.</p></div>
+<div class="aviso">O envio deste formulário representa uma solicitação de levantamento. Não significa publicação ou correção automática. As informações serão conferidas pela equipe.</div>
+<form class="card formulario" action="#" method="post">
+  <h2>Identificação de quem envia</h2>
+  <div class="campo"><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" required></div>
+  <div class="campo"><label for="vinculo">Vínculo com a instituição</label><input id="vinculo" name="vinculo" type="text" placeholder="Ex.: estudante, servidor, familiar, visitante" required></div>
+  <div class="campo"><label for="curso">Curso ou setor</label><input id="curso" name="curso" type="text"></div>
+  <div class="campo"><label for="email">E-mail institucional</label><input id="email" name="email" type="email" required></div>
+  <div class="campo"><label for="telefone">Telefone (opcional)</label><input id="telefone" name="telefone" type="tel"></div>
+  <h2>Informações da indicação</h2>
+  <div class="campo"><label for="categoria">Categoria</label><select id="categoria" name="categoria" required><option value="">Selecione</option><option>Setor do campus</option><option>Professor ou professora</option><option>Técnico ou técnica administrativa</option><option>Produção do campus</option><option>Correção ou atualização</option></select></div>
+  <div class="campo"><label for="identificacao">Nome da pessoa, setor ou produção</label><input id="identificacao" name="identificacao" type="text" required></div>
+  <div class="campo"><label for="descricao">Informações da indicação ou correção</label><textarea id="descricao" name="descricao" placeholder="Descreva o que deve ser incluído ou corrigido."></textarea></div>
+  <div class="campo"><label for="fonte">Fonte ou forma de confirmação</label><input id="fonte" name="fonte" type="text"></div>
+  <button class="botao" type="submit">Enviar indicação</button>
+</form>
+
+</main>
+<footer class="rodape">
+<p><strong>Portal Conheça o IF Baiano</strong> | Projeto acadêmico desenvolvido na disciplina de Web I</p>
+<p>Curso Técnico em Informática — 2º Ano Informática — IF Baiano Campus Senhor do Bonfim — 2026</p>
+<p>Finalidade acadêmica e informativa | <a href="desenvolvedores.html">Conheça os desenvolvedores</a></p>
+</footer>
+</body>
+</html>
